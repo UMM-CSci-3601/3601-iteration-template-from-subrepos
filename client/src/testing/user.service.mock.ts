@@ -1,8 +1,8 @@
 import { Injectable } from '@angular/core';
 import { Observable, of } from 'rxjs';
-import { AppComponent } from 'src/app/app.component';
+import { AppComponent } from '../app/app.component';
 import { User, UserRole } from '../app/users/user';
-import { UserService } from 'src/app/users/user.service';
+import { UserService } from '../app/users/user.service';
 
 /**
  * A "mock" version of the `UserService` that can be used to test components
