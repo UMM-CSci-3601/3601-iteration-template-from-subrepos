@@ -10,5 +10,5 @@ import { MatCard, MatCardContent, MatCardHeader, MatCardSubtitle, MatCardTitle }
   styleUrl: './company-card.component.scss'
 })
 export class CompanyCardComponent {
-  @Input() company: Company;
+  @Input({ required: true }) company!: Company;
 }

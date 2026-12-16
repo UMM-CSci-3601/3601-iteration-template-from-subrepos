@@ -102,7 +102,7 @@ export class UserListComponent {
               `Problem contacting the server – Error Code: ${err.status}\nMessage: ${err.message}`
             );
           }
-          this.snackBar.open(this.errMsg(), 'OK', { duration: 6000 });
+          this.snackBar.open(this.errMsg() ?? '', 'OK', { duration: 6000 });
           // `catchError` needs to return the same type. `of` makes an observable of the same type, and makes the array still empty
           return of<User[]>([]);
         }),
@@ -113,7 +113,8 @@ export class UserListComponent {
           // production system, but it can be useful in debugging.
           // console.log('Users were filtered on the server')
         })
-      )
+      ),
+      { initialValue: [] as User[] }
     );
 
   // No need for fancy RXJS stuff. We do the fancy RXJS stuff where we call `toSignal`, i.e., up in

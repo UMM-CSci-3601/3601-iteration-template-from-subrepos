@@ -68,7 +68,7 @@ export class MockUserService implements Pick<UserService, 'getUsers' | 'getUserB
     } else if (id === MockUserService.testUsers[1]._id) {
       return of(MockUserService.testUsers[1]);
     } else {
-      return of(null);
+      return of(null as unknown as User);
     }
   }
 

@@ -14,5 +14,5 @@ import { Company } from './company';
 export class CompanyListComponent {
   private userService = inject(UserService);
 
-  companies: Signal<Company[]> = toSignal(this.userService.getCompanies());
+  companies: Signal<Company[]> = toSignal(this.userService.getCompanies(), { initialValue: [] as Company[] });
 }
