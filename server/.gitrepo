@@ -6,7 +6,7 @@
 [subrepo]
 	remote = https://github.com/UMM-CSci-3601/3601-server.git
 	branch = main
-	commit = 022da7cc0bdddee86470b8b8d8697dc0802f4422
-	parent = 9ce03d434fee26330190020a173517cc827c9f3f
+	commit = 53927be6d1a4477ed595c53bb65066823ec5df13
+	parent = d6b1a7c4a1bf3caa206d4caddc1d88a7b69af593
 	method = merge
 	cmdver = 0.4.9
