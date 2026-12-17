@@ -1,3 +1,10 @@
+> [!WARNING]
+> DO NOT EDIT!!!
+> We have chosen to do all the edits in the [fullstack lab](https://github.com/UMM-CSci-3601/fullstack-lab).
+> Edit there and then use `git subrepo push <name>` (from there) and `git subrepo pull <name>` (from here) to
+> migrate changes, where `name` is either `client`, `database`, or `server` depending on which part you
+> are updating.
+
 # CSCI 3601 Iteration Template <!-- omit in toc -->
 
 - [Development](#development)
