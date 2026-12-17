@@ -1,4 +1,4 @@
-# DockerScout in VSCode may flag the `node` and `caddy` images below has
+# DockerScout in VSCode may flag the `node` and `caddy` images below as
 # having vulnerabilities. We really don't need to worry about the
 # `node` image since it is just used to build our client JS/TS/Angular
 # code and then discarded after the build happens.
