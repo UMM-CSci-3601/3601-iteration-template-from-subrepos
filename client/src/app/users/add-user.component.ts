@@ -35,7 +35,8 @@ export class AddUserComponent {
       // to have maximum length limits.
       Validators.maxLength(50),
       (fc) => {
-        if (fc.value?.toLowerCase() === 'abc123' || fc.value.toLowerCase() === '123abc') {
+        const normalizedName = fc.value?.toLowerCase();
+        if (normalizedName === 'abc123' || normalizedName === '123abc') {
           return ({existingName: true});
         } else {
           return null;
